@@ -312,7 +312,7 @@
     .copy-overlay {
       position: absolute;
       inset: 0;
-      background: var(--accent-glow);
+      background: rgba(0, 0, 0, 0.7);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -332,12 +332,16 @@
     }
 
     .copy-overlay span {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
       color: #ffffff;
       font-weight: 600;
       font-size: 0.85rem;
       display: flex;
       align-items: center;
       gap: 0.4rem;
+      text-shadow: 0 0 4px rgba(0,0,0,0.8), 0 0 2px rgba(0,0,0,0.8);
     }
 
     /* Empty State */
